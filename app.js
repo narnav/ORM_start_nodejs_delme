@@ -31,10 +31,6 @@ const get_all_users = async () => {
     console.table(users.map(u => u.toJSON()));
 };
 
-const close_db = async () => {
-    await sequelize.close();
-};
-
 const main = async () => {
     await connectDB();
     await User.sync();
